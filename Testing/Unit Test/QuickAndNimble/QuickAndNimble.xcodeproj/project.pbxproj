@@ -1,0 +1,517 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7CE0BF472E354E37004294E5 /* Quick in Frameworks */ = {isa = PBXBuildFile; productRef = 7CE0BF462E354E37004294E5 /* Quick */; };
+		7CE0BF492E354E37004294E5 /* QuickLint in Frameworks */ = {isa = PBXBuildFile; productRef = 7CE0BF482E354E37004294E5 /* QuickLint */; };
+		7CE0BF4B2E354E37004294E5 /* quicklint in Frameworks */ = {isa = PBXBuildFile; productRef = 7CE0BF4A2E354E37004294E5 /* quicklint */; };
+		7CE0BF4E2E354E5C004294E5 /* Nimble in Frameworks */ = {isa = PBXBuildFile; productRef = 7CE0BF4D2E354E5C004294E5 /* Nimble */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7CE0BF402E354DD4004294E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7CE0BF182E354D72004294E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CE0BF1F2E354D72004294E5;
+			remoteInfo = QuickAndNimble;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7CE0BF202E354D72004294E5 /* QuickAndNimble.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickAndNimble.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CE0BF3C2E354DD4004294E5 /* QuickAndNimbleTest.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuickAndNimbleTest.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7CE0BF322E354D74004294E5 /* Exceptions for "QuickAndNimble" folder in "QuickAndNimble" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7CE0BF1F2E354D72004294E5 /* QuickAndNimble */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7CE0BF222E354D72004294E5 /* QuickAndNimble */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7CE0BF322E354D74004294E5 /* Exceptions for "QuickAndNimble" folder in "QuickAndNimble" target */,
+			);
+			path = QuickAndNimble;
+			sourceTree = "<group>";
+		};
+		7CE0BF3D2E354DD4004294E5 /* QuickAndNimbleTest */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = QuickAndNimbleTest;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7CE0BF1D2E354D72004294E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CE0BF392E354DD4004294E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CE0BF472E354E37004294E5 /* Quick in Frameworks */,
+				7CE0BF4E2E354E5C004294E5 /* Nimble in Frameworks */,
+				7CE0BF492E354E37004294E5 /* QuickLint in Frameworks */,
+				7CE0BF4B2E354E37004294E5 /* quicklint in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7CE0BF172E354D72004294E5 = {
+			isa = PBXGroup;
+			children = (
+				7CE0BF222E354D72004294E5 /* QuickAndNimble */,
+				7CE0BF3D2E354DD4004294E5 /* QuickAndNimbleTest */,
+				7CE0BF212E354D72004294E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7CE0BF212E354D72004294E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7CE0BF202E354D72004294E5 /* QuickAndNimble.app */,
+				7CE0BF3C2E354DD4004294E5 /* QuickAndNimbleTest.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7CE0BF1F2E354D72004294E5 /* QuickAndNimble */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CE0BF332E354D74004294E5 /* Build configuration list for PBXNativeTarget "QuickAndNimble" */;
+			buildPhases = (
+				7CE0BF1C2E354D72004294E5 /* Sources */,
+				7CE0BF1D2E354D72004294E5 /* Frameworks */,
+				7CE0BF1E2E354D72004294E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7CE0BF222E354D72004294E5 /* QuickAndNimble */,
+			);
+			name = QuickAndNimble;
+			packageProductDependencies = (
+			);
+			productName = QuickAndNimble;
+			productReference = 7CE0BF202E354D72004294E5 /* QuickAndNimble.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7CE0BF3B2E354DD4004294E5 /* QuickAndNimbleTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CE0BF422E354DD4004294E5 /* Build configuration list for PBXNativeTarget "QuickAndNimbleTest" */;
+			buildPhases = (
+				7CE0BF382E354DD4004294E5 /* Sources */,
+				7CE0BF392E354DD4004294E5 /* Frameworks */,
+				7CE0BF3A2E354DD4004294E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7CE0BF412E354DD4004294E5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7CE0BF3D2E354DD4004294E5 /* QuickAndNimbleTest */,
+			);
+			name = QuickAndNimbleTest;
+			packageProductDependencies = (
+				7CE0BF462E354E37004294E5 /* Quick */,
+				7CE0BF482E354E37004294E5 /* QuickLint */,
+				7CE0BF4A2E354E37004294E5 /* quicklint */,
+				7CE0BF4D2E354E5C004294E5 /* Nimble */,
+			);
+			productName = QuickAndNimbleTest;
+			productReference = 7CE0BF3C2E354DD4004294E5 /* QuickAndNimbleTest.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7CE0BF182E354D72004294E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					7CE0BF1F2E354D72004294E5 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					7CE0BF3B2E354DD4004294E5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 7CE0BF1F2E354D72004294E5;
+					};
+				};
+			};
+			buildConfigurationList = 7CE0BF1B2E354D72004294E5 /* Build configuration list for PBXProject "QuickAndNimble" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7CE0BF172E354D72004294E5;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7CE0BF452E354E37004294E5 /* XCRemoteSwiftPackageReference "Quick" */,
+				7CE0BF4C2E354E5C004294E5 /* XCRemoteSwiftPackageReference "Nimble" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7CE0BF212E354D72004294E5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7CE0BF1F2E354D72004294E5 /* QuickAndNimble */,
+				7CE0BF3B2E354DD4004294E5 /* QuickAndNimbleTest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7CE0BF1E2E354D72004294E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CE0BF3A2E354DD4004294E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7CE0BF1C2E354D72004294E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CE0BF382E354DD4004294E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7CE0BF412E354DD4004294E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CE0BF1F2E354D72004294E5 /* QuickAndNimble */;
+			targetProxy = 7CE0BF402E354DD4004294E5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7CE0BF342E354D74004294E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuickAndNimble/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.satya.QuickAndNimble;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7CE0BF352E354D74004294E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuickAndNimble/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.satya.QuickAndNimble;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7CE0BF362E354D74004294E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7CE0BF372E354D74004294E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7CE0BF432E354DD4004294E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.satya.QuickAndNimbleTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuickAndNimble.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuickAndNimble";
+			};
+			name = Debug;
+		};
+		7CE0BF442E354DD4004294E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.satya.QuickAndNimbleTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuickAndNimble.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuickAndNimble";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7CE0BF1B2E354D72004294E5 /* Build configuration list for PBXProject "QuickAndNimble" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CE0BF362E354D74004294E5 /* Debug */,
+				7CE0BF372E354D74004294E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CE0BF332E354D74004294E5 /* Build configuration list for PBXNativeTarget "QuickAndNimble" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CE0BF342E354D74004294E5 /* Debug */,
+				7CE0BF352E354D74004294E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CE0BF422E354DD4004294E5 /* Build configuration list for PBXNativeTarget "QuickAndNimbleTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CE0BF432E354DD4004294E5 /* Debug */,
+				7CE0BF442E354DD4004294E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7CE0BF452E354E37004294E5 /* XCRemoteSwiftPackageReference "Quick" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Quick/Quick.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+		7CE0BF4C2E354E5C004294E5 /* XCRemoteSwiftPackageReference "Nimble" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Quick/Nimble.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7CE0BF462E354E37004294E5 /* Quick */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CE0BF452E354E37004294E5 /* XCRemoteSwiftPackageReference "Quick" */;
+			productName = Quick;
+		};
+		7CE0BF482E354E37004294E5 /* QuickLint */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CE0BF452E354E37004294E5 /* XCRemoteSwiftPackageReference "Quick" */;
+			productName = QuickLint;
+		};
+		7CE0BF4A2E354E37004294E5 /* quicklint */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CE0BF452E354E37004294E5 /* XCRemoteSwiftPackageReference "Quick" */;
+			productName = quicklint;
+		};
+		7CE0BF4D2E354E5C004294E5 /* Nimble */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CE0BF4C2E354E5C004294E5 /* XCRemoteSwiftPackageReference "Nimble" */;
+			productName = Nimble;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7CE0BF182E354D72004294E5 /* Project object */;
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:ProxyPattern/ProxyPattern.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:FlyweightPattern/FlyweightPattern.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:FacadePattern/FacadePattern.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:BridgePattern/BridgePattern.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:AdaptorPattern/AdaptorPattern.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:DecoratorPattern/DecoratorPattern.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:CompositePattern/CompositePattern.xcodeproj">
+   </FileRef>
+</Workspace>
